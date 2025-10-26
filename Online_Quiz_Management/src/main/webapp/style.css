@@ -1,0 +1,93 @@
+/* style.css: Place this in src/main/webapp/style.css (or adjust path) */
+
+/* Reset and base */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.main-container {
+    background: #ffffffcc;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(60,60,90,0.08);
+    padding: 2.5rem 2.5rem 2rem 2.5rem;
+    width: 400px;
+    max-width: 95vw;
+}
+h1, h2 {
+    margin-top: 0;
+    font-weight: 600;
+    color: #3730a3;
+    letter-spacing: 1px;
+}
+h2 {
+    margin-bottom: 1.2rem;
+}
+a, .btn {
+    display: inline-block;
+    padding: 0.7rem 1.4rem;
+    margin: 1rem 0 0 0;
+    background: #4f46e5;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background 0.2s, transform 0.2s;
+    text-decoration: none;
+    cursor: pointer;
+}
+a:hover, .btn:hover {
+    background: #4338ca;
+    transform: scale(1.04);
+}
+form {
+    margin: 0;
+}
+.quiz-question {
+    margin-bottom: 1.7rem;
+}
+.quiz-options label {
+    display: block;
+    padding: 0.4rem 0.6rem;
+    font-size: 1.05rem;
+    border-radius: 6px;
+    margin-top: 0.5rem;
+    background: #f1f5f9;
+    cursor: pointer;
+    transition: background 0.13s;
+}
+.quiz-options input[type="radio"]:focus + label,
+.quiz-options label:hover {
+    background: #e0e7ff;
+}
+input[type="submit"] {
+    background: #10b981;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 0.75rem 1.4rem;
+    margin-top: 1.3rem;
+    font-size: 1.06rem;
+    letter-spacing: .5px;
+    transition: background 0.22s, transform 0.18s;
+    cursor: pointer;
+}
+input[type="submit"]:hover {
+    background: #059669;
+    transform: scale(1.03);
+}
+.result-score {
+    font-size: 1.3rem;
+    color: #2563eb;
+}
+@media (max-width: 500px) {
+    .main-container {
+        padding: 1.3rem 0.7rem 1.5rem 0.7rem;
+        width: 100vw;
+    }
+}

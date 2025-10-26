@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="..." xmlns="..." xsi:schemaLocation="..." id="WebApp_ID" version="3.1">
+  <display-name>Online_Quiz_Management</display-name>
+
+  <servlet>
+    <servlet-name>Quiz</servlet-name>
+    <servlet-class>controller.QuizServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Quiz</servlet-name>
+    <url-pattern>/QuizServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>Result</servlet-name>
+    <servlet-class>controller.ResultServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>Result</servlet-name>
+    <url-pattern>/ResultServlet</url-pattern>
+  </servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+
+</web-app>
